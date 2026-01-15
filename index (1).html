@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CleanHome Services</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f7f9fc;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #4facfe, #00f2fe);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin-bottom: 10px;
+      font-size: 2.5rem;
+    }
+    header p {
+      font-size: 1.2rem;
+    }
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2rem;
+      color: #333;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 25px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #4facfe;
+    }
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      align-items: center;
+    }
+    .about img {
+      width: 100%;
+      border-radius: 12px;
+    }
+    .contact {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 30px;
+      max-width: 600px;
+      margin: auto;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+    .contact label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    .contact input,
+    .contact textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+    .contact button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 12px;
+      background: #4facfe;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    .contact button:hover {
+      background: #00c6fb;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #f0f3f8;
+      margin-top: 40px;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 768px) {
+      .about {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>CleanHome Services</h1>
+  <p>Professional house & apartment cleaning by a trusted freelancer</p>
+</header>
+
+<section class="container">
+  <h2 class="section-title">Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Apartment Cleaning</h3>
+      <p>Regular or deep cleaning for apartments of any size. Kitchens, bathrooms, living areas, and bedrooms.</p>
+    </div>
+    <div class="card">
+      <h3>House Cleaning</h3>
+      <p>Complete house cleaning including dusting, vacuuming, mopping, and surface disinfection.</p>
+    </div>
+    <div class="card">
+      <h3>Deep Cleaning</h3>
+      <p>Detailed top-to-bottom cleaning for move-in, move-out, or seasonal refresh.</p>
+    </div>
+    <div class="card">
+      <h3>Custom Requests</h3>
+      <p>Flexible cleaning plans tailored to your needs and schedule.</p>
+    </div>
+  </div>
+</section>
+
+<section class="container">
+  <h2 class="section-title">About Me</h2>
+  <div class="about">
+    <div>
+      <p>
+        Hi, I’m a professional freelance cleaner with several years of experience providing reliable and high-quality cleaning services.
+        I use safe, effective products and pay attention to every detail to make your home fresh and comfortable.
+      </p>
+      <p>
+        My goal is simple: give you a clean home and more free time.
+      </p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=900&q=80" alt="Cleaning service">
+  </div>
+</section>
+
+<section class="container">
+  <h2 class="section-title">Contact & Booking</h2>
+  <div class="contact">
+    <form>
+      <label for="name">Your Name</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+
+      <label for="message">Cleaning Details</label>
+      <textarea id="message" rows="4" placeholder="Tell me about your cleaning needs"></textarea>
+
+      <button type="submit">Request a Quote</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  © 2026 CleanHome Services · Freelance Cleaning
+</footer>
+
+</body>
+</html>
